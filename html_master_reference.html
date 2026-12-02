@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<!--
+  ==========================================================================
+  THE ULTIMATE PURE HTML5 MASTER REFERENCE PROJECT
+  Notes: Pure HTML only - zero CSS, zero JavaScript, standard HTML5 semantics
+  ==========================================================================
+-->
+<html lang="en">
+
+  <!-- ====================================================================== -->
+  <!-- 1. HEAD SECTION: Metadata, document title, and setup information       -->
+  <!-- Notice: Content in <head> is NOT directly rendered on the visual page. -->
+  <!-- ====================================================================== -->
+  <head>
+    <!-- Character Encoding: Tells browser to render international characters & symbols correctly -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive Viewport: Ensures mobile browsers scale the webpage properly -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO & Search Engine Meta Tags -->
+    <meta name="description" content="A comprehensive, beginner-friendly, pure HTML reference project covering all core HTML5 elements, tags, and attributes.">
+    <meta name="keywords" content="HTML, HTML5, Learn HTML, Web Development, Semantic HTML">
+    <meta name="author" content="Student & Web Dev Teacher">
+
+    <!-- Document Title: Displayed on browser tab and bookmarks -->
+    <title>The Ultimate HTML Masterclass & Reference Project</title>
+
+    <!-- Base URL (demonstrating <base> tag, commented out so it won't break relative paths) -->
+    <!-- <base href="https://example.com/" target="_blank"> -->
+
+    <!-- Favicon link (icon shown next to title in browser tab) -->
+    <link rel="icon" type="image/x-icon" href="Assets/nepalcardlogo.jpeg">
+  </head>
+
+  <!-- ====================================================================== -->
+  <!-- 2. BODY SECTION: Visible content shown to users in the browser         -->
+  <!-- ====================================================================== -->
+  <body>
+
+    <!-- ==================================================================== -->
+    <!-- SEMANTIC ELEMENT: <header> - Introductory content or page header     -->
+    <!-- ==================================================================== -->
+    <header id="top">
+      <h1>The Ultimate HTML Masterclass Guide</h1>
+      <p>
+        Welcome to your complete, single-file HTML encyclopedia! This entire document is written in 
+        <strong>100% pure HTML</strong> with no CSS styling and no JavaScript logic.
+      </p>
+
+      <hr>
+
+      <!-- ================================================================== -->
+      <!-- NAVIGATION ELEMENT: <nav> - Navigation menu with internal jump links-->
+      <!-- ================================================================== -->
+      <nav aria-label="Table of Contents">
+        <h2>Table of Contents (Internal Anchor Links)</h2>
+        <ul>
+          <li><a href="#section-headings">1. Headings &amp; Hierarchy</a></li>
+          <li><a href="#section-text">2. Paragraphs &amp; Text Formatting</a></li>
+          <li><a href="#section-links">3. Links &amp; Anchors</a></li>
+          <li><a href="#section-media">4. Images &amp; Media (Audio, Video, SVG, Canvas, Iframe)</a></li>
+          <li><a href="#section-lists">5. Lists (Ordered, Unordered, Definition, Nested)</a></li>
+          <li><a href="#section-tables">6. Tables (Complex Tables, Colspan, Rowspan)</a></li>
+          <li><a href="#section-forms">7. Forms &amp; User Input (Inputs, Selects, Validation)</a></li>
+          <li><a href="#section-semantics">8. Semantic Layout Tags</a></li>
+          <li><a href="#section-other">9. Interactive &amp; Miscellaneous Elements</a></li>
+          <li><a href="#section-attributes">10. Global &amp; Special HTML Attributes</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <hr>
+
+    <!-- ==================================================================== -->
+    <!-- SEMANTIC ELEMENT: <main> - Central, unique content of the document    -->
+    <!-- ==================================================================== -->
+    <main>
+
+      <!-- ================================================================== -->
+      <!-- SECTION 1: HEADINGS (H1 through H6)                                -->
+      <!-- ================================================================== -->
+      <section id="section-headings">
+        <h2>1. Heading Elements (&lt;h1&gt; through &lt;h6&gt;)</h2>
+        <p>
+          Headings organize content into a clear visual and logical hierarchy. 
+          Search engines and screen readers use them to understand your document structure.
+        </p>
+
+        <h1>Heading 1 (&lt;h1&gt;) - Main Document Title (Normally one per page)</h1>
+        <h2>Heading 2 (&lt;h2&gt;) - Major Section Title</h2>
+        <h3>Heading 3 (&lt;h3&gt;) - Sub-section Title</h3>
+        <h4>Heading 4 (&lt;h4&gt;) - Minor Topic Title</h4>
+        <h5>Heading 5 (&lt;h5&gt;) - Sub-topic or Item Title</h5>
+        <h6>Heading 6 (&lt;h6&gt;) - Deepest Heading Level</h6>
+
+        <p><small><a href="#top">Back to top &#8593;</a></small></p>
+      </section>
+
+      <hr>
+
+      <!-- ================================================================== -->
+      <!-- SECTION 2: PARAGRAPHS & INLINE TEXT FORMATTING                     -->
+      <!-- ================================================================== -->
+      <section id="section-text">
+        <h2>2. Paragraphs &amp; Text Formatting Elements</h2>
+
+        <!-- Paragraph element -->
+        <p>
+          This is a standard paragraph created using the <code>&lt;p&gt;</code> tag. 
+          Browsers automatically add margin/spacing before and after each paragraph.
+        </p>
+
+        <!-- Line breaks and horizontal rules (Void Elements: no closing tag needed) -->
+        <p>
+          This is the first line of text.<br>
+          This is the second line in the exact same paragraph, pushed down using a <code>&lt;br&gt;</code> line-break element.
+        </p>
+
+        <!-- Horizontal separator line -->
+        <hr>
+
+        <h3>Inline Formatting Tags</h3>
+        <p>
+          HTML provides specific tags to convey both visual style and semantic meaning:
+        </p>
+
+        <ul>
+          <li><strong>Bold text:</strong> <b>&lt;b&gt; tag</b> makes text bold for visual attention without extra semantic importance.</li>
+          <li><strong>Strong importance:</strong> <strong>&lt;strong&gt; tag</strong> marks content with urgent, serious, or critical importance (spoken loudly by screen readers).</li>
+          <li><strong>Italic text:</strong> <i>&lt;i&gt; tag</i> renders text in italics (often used for alternate voice, technical terms, or foreign words).</li>
+          <li><strong>Emphasized text:</strong> <em>&lt;em&gt; tag</em> places stress emphasis on a phrase, altering spoken inflection.</li>
+          <li><strong>Underlined text:</strong> <u>&lt;u&gt; tag</u> underlines text (use sparingly to avoid confusion with hyperlinks).</li>
+          <li><strong>Marked / Highlighted text:</strong> <mark>&lt;mark&gt; tag</mark> highlights text with a yellow background by default, denoting relevance or search hits.</li>
+          <li><strong>Smaller text:</strong> <small>&lt;small&gt; tag</small> represents side comments, disclaimers, or copyright text.</li>
+          <li><strong>Deleted text:</strong> <del>&lt;del&gt; tag</del> indicates content that has been removed or replaced (strike-through).</li>
+          <li><strong>Inserted text:</strong> <ins>&lt;ins&gt; tag</ins> indicates newly added content (usually underlined).</li>
+          <li><strong>Strikethrough text:</strong> <s>&lt;s&gt; tag</s> marks text that is no longer accurate or relevant (e.g., old price: <s>$50</s> now $35).</li>
+          <li><strong>Subscript:</strong> Chemical formula for Water: H<sub>2</sub>O (using <code>&lt;sub&gt;</code>).</li>
+          <li><strong>Superscript:</strong> Mathematical expression: E = mc<sup>2</sup>, or 1<sup>st</sup> place (using <code>&lt;sup&gt;</code>).</li>
+          <li><strong>Abbreviations:</strong> Hover over <abbr title="HyperText Markup Language">HTML</abbr> to view the full definition (using <code>&lt;abbr&gt;</code> with <code>title</code>).</li>
+          <li><strong>Citations:</strong> Book title: <cite>The Great Gatsby</cite> (using <code>&lt;cite&gt;</code>).</li>
+          <li><strong>Bi-directional Override:</strong> <bdo dir="rtl">This English sentence is displayed right-to-left.</bdo> (using <code>&lt;bdo&gt;</code>).</li>
+          <li><strong>Bi-directional Isolation:</strong> User name: <bdi>مرحبا</bdi> stays separated from text flow (using <code>&lt;bdi&gt;</code>).</li>
+        </ul>
+
+        <p><small><a href="#top">Back to top &#8593;</a></small></p>
+      </section>
+
+      <hr>
+
+      <!-- ================================================================== -->
+      <!-- SECTION 3: HYPERLINKS AND NAVIGATION                               -->
+      <!-- ================================================================== -->
+      <section id="section-links">
+        <h2>3. Links &amp; Navigation Elements (&lt;a&gt;)</h2>
+        <p>
+          The anchor tag <code>&lt;a&gt;</code> connects pages together across the internet or within the same document.
+        </p>
+
+        <ul>
+          <!-- Internal Link -->
+          <li>
+            <strong>Internal Jump Link:</strong> 
+            <a href="#section-forms">Jump straight down to the Forms section</a> (uses <code>href="#id"</code>).
+          </li>
+
+          <!-- External Link -->
+          <li>
+            <strong>External Link:</strong> 
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+              Visit MDN Web Docs (opens in a new browser tab)
+            </a> 
+            (uses <code>target="_blank"</code> and secure <code>rel="noopener noreferrer"</code>).
+          </li>
+
+          <!-- Email Link -->
+          <li>
+            <strong>Email Link:</strong> 
+            <a href="mailto:teacher@example.com?subject=HTML%20Question&amp;body=Hello%20Teacher,">
+              Send an email to teacher@example.com
+            </a> (uses <code>mailto:</code> protocol).
+          </li>
+
+          <!-- Telephone Link -->
+          <li>
+            <strong>Telephone Call Link:</strong> 
+            <a href="tel:+1234567890">Call +1 (234) 567-890</a> (uses <code>tel:</code> protocol on phones).
+          </li>
+
+          <!-- Download Link -->
+          <li>
+            <strong>Download Link:</strong> 
+            <a href="Assets/nepalcardlogo.jpeg" download="downloaded_logo.jpeg">
+              Download the Nepal Card Logo image
+            </a> (uses the <code>download</code> attribute to prompt saving rather than navigating).
+          </li>
+        </ul>
+
+        <p><small><a href="#top">Back to top &#8593;</a></small></p>
+      </section>
+
+      <hr>
+
+      <!-- ================================================================== -->
+      <!-- SECTION 4: IMAGES AND MEDIA                                        -->
+      <!-- ================================================================== -->
+      <section id="section-media">
+        <h2>4. Images and Multimedia Elements</h2>
+
+        <!-- Standard Image (Void element) -->
+        <h3>4.1 Standard Image (&lt;img&gt;)</h3>
+        <p>
+          The <code>&lt;img&gt;</code> tag embeds an image. It is a <em>void element</em> (no closing tag). 
+          The <code>alt</code> attribute provides critical alternative text for accessibility and when images fail to load.
+        </p>
+
+        <!-- Using the local project asset -->
+        <img src="Assets/nepalcardlogo.jpeg" 
+             alt="Nepal Card Company Official Logo" 
+             width="200" 
+             height="200" 
+             loading="lazy" 
+             title="Nepal Card Logo">
+
+        <!-- Figure and Figure Caption -->
+        <h3>4.2 Figure and Caption (&lt;figure&gt; &amp; &lt;figcaption&gt;)</h3>
+        <figure>
+          <img src="Assets/nepalcardlogo.jpeg" 
+               alt="Nepal Card Brand Representation" 
+               width="150" 
+               height="150">
+          <figcaption>Figure 1: The Nepal Card brand asset displayed inside semantic figure tags.</figcaption>
+        </figure>
+
+        <!-- Picture & Source Elements for Responsive Art Direction -->
+        <h3>4.3 Responsive Picture (&lt;picture&gt; and &lt;source&gt;)</h3>
+        <p>The <code>&lt;picture&gt;</code> tag allows serving different image resolutions or formats:</p>
+        <picture>
+          <!-- Different image for wider screens -->
+          <source media="(min-width: 800px)" srcset="Assets/nepalcardlogo.jpeg">
+          <!-- Fallback image -->
+          <img src="Assets/nepalcardlogo.jpeg" alt="Responsive Nepal Card image fallback" width="120">
+        </picture>
+
+        <!-- Audio Player -->
+        <h3>4.4 Audio Playback (&lt;audio&gt; and &lt;source&gt;)</h3>
+        <p>
+          The <code>&lt;audio&gt;</code> element plays audio files. The <code>controls</code> attribute provides built-in browser buttons (play, pause, volume).
+        </p>
+        <audio controls preload="metadata">
+          <source src="sample-audio.mp3" type="audio/mpeg">
+          <source src="sample-audio.ogg" type="audio/ogg">
+          Your browser does not support the audio element.
+        </audio>
+
+        <!-- Video Player -->
+        <h3>4.5 Video Playback (&lt;video&gt;, &lt;source&gt;, and &lt;track&gt;)</h3>
+        <p>
+          The <code>&lt;video&gt;</code> element plays videos directly in HTML without third-party plugins.
+        </p>
+        <video width="320" height="240" controls poster="Assets/nepalcardlogo.jpeg">
+          <source src="sample-video.mp4" type="video/mp4">
+          <source src="sample-video.webm" type="video/webm">
+          <!-- Subtitles / captions track -->
+          <track src="captions_en.vtt" kind="subtitles" srclang="en" label="English">
+          Your browser does not support the video tag.
+        </video>
+
+        <!-- Embedded Content: Iframe -->
+        <h3>4.6 Embedded Web Pages (&lt;iframe&gt;)</h3>
+        <p>
+          An iframe (Inline Frame) embeds another HTML page inside the current page.
+        </p>
+        <iframe src="about:blank" 
+                title="Demonstration Inline Frame" 
+                width="350" 
+                height="150" 
+                loading="lazy">
+          Your browser does not support iframes.
+        </iframe>
+
+        <!-- Scalable Vector Graphics: SVG -->
+        <h3>4.7 Scalable Vector Graphics (&lt;svg&gt;)</h3>
+        <p>
+          SVG draws vector shapes using XML-based HTML tags that stay sharp at any zoom level:
+        </p>
+        <svg width="150" height="100" role="img" aria-label="A red circle and blue rectangle inside an SVG canvas">
+          <rect x="10" y="10" width="80" height="80" fill="navy"></rect>
+          <circle cx="95" cy="50" r="35" fill="crimson"></circle>
+          <text x="15" y="55" fill="white" font-family="sans-serif" font-size="12">HTML SVG</text>
+        </svg>
+
+        <!-- HTML5 Canvas Element -->
+        <h3>4.8 HTML5 Drawing Canvas (&lt;canvas&gt;)</h3>
+        <p>
+          The <code>&lt;canvas&gt;</code> element creates a drawable bitmap surface (normally scripted with JavaScript to draw 2D graphics/games).
+        </p>
+        <canvas id="myCanvas" width="200" height="80">
+          Your browser does not support the HTML5 canvas tag.
+        </canvas>
+
+        <p><small><a href="#top">Back to top &#8593;</a></small></p>
+      </section>
+
+      <hr>
+
+      <!-- ================================================================== -->
+      <!-- SECTION 5: LISTS                                                   -->
+      <!-- ================================================================== -->
+      <section id="section-lists">
+        <h2>5. Lists (&lt;ul&gt;, &lt;ol&gt;, &lt;dl&gt;)</h2>
+
+        <!-- Unordered List -->
+        <h3>5.1 Unordered List (&lt;ul&gt; with bullet markers)</h3>
+        <ul>
+          <li>HTML (Structure)</li>
+          <li>CSS (Presentation / Styling)</li>
+          <li>JavaScript (Interactivity &amp; Behavior)</li>
+        </ul>
+
+        <!-- Ordered List with Attributes -->
+        <h3>5.2 Ordered List (&lt;ol&gt; with numbered order)</h3>
+        <!-- type="A" gives uppercase letters, start="1" starts at first item, reversed counts backwards -->
+        <ol type="1" start="1">
+          <li>Pre-heat the oven</li>
+          <li>Mix dry and wet ingredients</li>
+          <li>Bake for 25 minutes at 180&deg;C</li>
+          <li>Let cool before serving</li>
+        </ol>
+
+        <!-- Nested List -->
+        <h3>5.3 Nested List (Hierarchy)</h3>
+        <ul>
+          <li>Front-End Technologies
+            <ul>
+              <li>HTML5
+                <ol>
+                  <li>Syntax &amp; Elements</li>
+                  <li>Semantics</li>
+                  <li>Forms</li>
+                </ol>
+              </li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+            </ul>
+          </li>
+          <li>Back-End Technologies
+            <ul>
+              <li>Node.js</li>
+              <li>Python</li>
+              <li>Databases</li>
+            </ul>
+          </li>
+        </ul>
+
+        <!-- Description / Definition List -->
+        <h3>5.4 Description List (&lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;)</h3>
+        <p>
+          Used for glossaries, dictionaries, key-value pairs, or metadata:
+        </p>
+        <dl>
+          <dt><strong>HTML</strong></dt>
+          <dd>HyperText Markup Language: the fundamental standard markup language for documents designed to be displayed in a web browser.</dd>
+
+          <dt><strong>Element</strong></dt>
+          <dd>A complete individual component of an HTML document, consisting of an opening tag, attributes, content, and a closing tag.</dd>
+
+          <dt><strong>Attribute</strong></dt>
+          <dd>A modifier of an HTML element providing extra properties, configuration, or values (e.g., <code>id</code>, <code>src</code>, <code>class</code>).</dd>
+        </dl>
+
+        <p><small><a href="#top">Back to top &#8593;</a></small></p>
+      </section>
+
+      <hr>
+
+      <!-- ================================================================== -->
+      <!-- SECTION 6: TABLES                                                  -->
+      <!-- ================================================================== -->
+      <section id="section-tables">
+        <h2>6. Tables (&lt;table&gt;)</h2>
+        <p>
+          Tables present two-dimensional, tabular data organized into rows and columns.
+        </p>
+
+        <!-- Table with explicit border attribute demonstrating pure HTML table framing -->
+        <table border="1" cellpadding="8" cellspacing="0" summary="A quarterly company financial summary table">
+          <!-- Table Caption -->
+          <caption><strong>Company Quarterly Performance Report</strong></caption>
+
+          <!-- Column Grouping (for column formatting) -->
+          <colgroup>
+            <col span="1">
+            <col span="2">
+            <col span="1">
+          </colgroup>
+
+          <!-- Table Header -->
+          <thead>
+            <tr>
+              <th scope="col">Department</th>
+              <th scope="col">Quarter 1 ($)</th>
+              <th scope="col">Quarter 2 ($)</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+
+          <!-- Table Body -->
+          <tbody>
+            <tr>
+              <th scope="row">Engineering</th>
+              <td>45,000</td>
+              <td>52,000</td>
+              <td>On Target</td>
+            </tr>
+            <tr>
+              <th scope="row">Marketing</th>
+              <td>28,000</td>
+              <td>31,500</td>
+              <td>Under Budget</td>
+            </tr>
+            <!-- Demonstrating colspan: merging 2 columns together -->
+            <tr>
+              <th scope="row">Research &amp; Innovation</th>
+              <td colspan="2" align="center">Merged Budget: $60,000 Total for Q1 &amp; Q2</td>
+              <td>Active</td>
+            </tr>
+            <!-- Demonstrating rowspan: merging 2 rows vertically -->
+            <tr>
+              <th scope="row" rowspan="2">Customer Support</th>
+              <td>12,000 (Tier 1)</td>
+              <td>14,000</td>
+              <td rowspan="2">Expanding</td>
+            </tr>
+            <tr>
+              <td>8,000 (Tier 2)</td>
+              <td>9,500</td>
+            </tr>
+          </tbody>
+
+          <!-- Table Footer -->
+          <tfoot>
+            <tr>
+              <th scope="row">Total Summary</th>
+              <td>$93,000</td>
+              <td>$107,000</td>
+              <td>Audited</td>
+            </tr>
+          </tfoot>
+        </table>
+
+        <p><small><a href="#top">Back to top &#8593;</a></small></p>
+      </section>
+
+      <hr>
+
+      <!-- ================================================================== -->
+      <!-- SECTION 7: FORMS AND USER INPUT                                    -->
+      <!-- ================================================================== -->
+      <section id="section-forms">
+        <h2>7. Forms &amp; User Inputs (&lt;form&gt;)</h2>
+        <p>
+          Forms collect data from users to be sent to a server for processing.
+        </p>
+
+        <!-- Form container with method, action, autocomplete, and encoding type -->
+        <form action="/submit-form" method="post" enctype="multipart/form-data" autocomplete="on">
+
+          <!-- Fieldset 1: Account & Identity Details -->
+          <fieldset>
+            <legend><strong>Account &amp; Contact Credentials</strong></legend>
+
+            <!-- Text Input -->
+            <p>
+              <label for="username">Full Name (Required, autofocus):</label><br>
+              <input type="text" id="username" name="user_full_name" placeholder="John Doe" required autofocus autocomplete="name" minlength="3" maxlength="50">
+            </p>
+
+            <!-- Password Input -->
+            <p>
+              <label for="userpassword">Password (Required, min 8 chars):</label><br>
+              <input type="password" id="userpassword" name="user_password" placeholder="Enter secure password" required minlength="8" autocomplete="current-password">
+            </p>
+
+            <!-- Email Input -->
+            <p>
+              <label for="useremail">Email Address:</label><br>
+              <input type="email" id="useremail" name="user_email" placeholder="john@example.com" required autocomplete="email">
+            </p>
+
+            <!-- Telephone Input -->
+            <p>
+              <label for="usertel">Phone Number:</label><br>
+              <input type="tel" id="usertel" name="user_telephone" placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+              <small>Format: 123-456-7890</small>
+            </p>
+
+            <!-- Number Input with min, max, step -->
+            <p>
+              <label for="userage">Age (18 to 100):</label><br>
+              <input type="number" id="userage" name="user_age" min="18" max="100" step="1" value="21">
+            </p>
+
+            <!-- Read-only input -->
+            <p>
+              <label for="accounttype">Account Status (Read-Only):</label><br>
+              <input type="text" id="accounttype" name="account_type" value="Active Student Member" readonly>
+            </p>
+
+            <!-- Disabled input -->
+            <p>
+              <label for="adminflag">Admin Rights (Disabled):</label><br>
+              <input type="text" id="adminflag" name="admin_flag" value="Access Restricted" disabled>
+            </p>
+          </fieldset>
+
+          <br>
+
+          <!-- Fieldset 2: Dates, Times, and Color pickers -->
+          <fieldset>
+            <legend><strong>Scheduling &amp; Preferences</strong></legend>
+
+            <!-- Date Picker -->
+            <p>
+              <label for="birthdate">Date of Birth:</label><br>
+              <input type="date" id="birthdate" name="user_birthdate" min="1920-01-01" max="2026-12-31">
+            </p>
+
+            <!-- Time Picker -->
+            <p>
+              <label for="apptime">Preferred Appointment Time:</label><br>
+              <input type="time" id="apptime" name="appointment_time">
+            </p>
+
+            <!-- Date and Local Time combined -->
+            <p>
+              <label for="meeting">Scheduled Meeting (Date &amp; Time):</label><br>
+              <input type="datetime-local" id="meeting" name="meeting_schedule">
+            </p>
+
+            <!-- Week picker -->
+            <p>
+              <label for="targetweek">Target Project Week:</label><br>
+              <input type="week" id="targetweek" name="target_week">
+            </p>
+
+            <!-- Month picker -->
+            <p>
+              <label for="gradmonth">Graduation Month:</label><br>
+              <input type="month" id="gradmonth" name="graduation_month">
+            </p>
+
+            <!-- Color Picker -->
+            <p>
+              <label for="favcolor">Choose Theme Color:</label><br>
+              <input type="color" id="favcolor" name="favorite_color" value="#0066cc">
+            </p>
+
+            <!-- Range slider with min, max, and step -->
+            <p>
+              <label for="skilllevel">HTML Skill Confidence Level (1-10):</label><br>
+              <input type="range" id="skilllevel" name="skill_level" min="1" max="10" step="1" value="8">
+            </p>
+          </fieldset>
+
+          <br>
+
+          <!-- Fieldset 3: Choices (Radio buttons and Checkboxes) -->
+          <fieldset>
+            <legend><strong>Options &amp; Selections</strong></legend>
+
+            <!-- Radio Buttons (Mutually exclusive: all share the same 'name') -->
+            <p>
+              <strong>Select your current study level (Radio buttons):</strong><br>
+              <input type="radio" id="level-beginner" name="experience_level" value="beginner" checked>
+              <label for="level-beginner">Beginner</label><br>
+
+              <input type="radio" id="level-intermediate" name="experience_level" value="intermediate">
+              <label for="level-intermediate">Intermediate</label><br>
+
+              <input type="radio" id="level-advanced" name="experience_level" value="advanced">
+              <label for="level-advanced">Advanced</label>
+            </p>
+
+            <!-- Checkboxes (Multiple choices permitted) -->
+            <p>
+              <strong>Topics of interest (Checkboxes - multi-select):</strong><br>
+              <input type="checkbox" id="topic-tags" name="interests" value="tags" checked>
+              <label for="topic-tags">HTML Tags and Structure</label><br>
+
+              <input type="checkbox" id="topic-forms" name="interests" value="forms" checked>
+              <label for="topic-forms">Web Forms and Validations</label><br>
+
+              <input type="checkbox" id="topic-semantics" name="interests" value="semantics">
+              <label for="topic-semantics">Semantic Accessibility</label><br>
+
+              <input type="checkbox" id="topic-tables" name="interests" value="tables">
+              <label for="topic-tables">Data Tables</label>
+            </p>
+          </fieldset>
+
+          <br>
+
+          <!-- Fieldset 4: Dropdowns, Textareas, and Files -->
+          <fieldset>
+            <legend><strong>Dropdown Menus &amp; Extended Input</strong></legend>
+
+            <!-- Select Dropdown with Optgroup -->
+            <p>
+              <label for="country">Country of Residence (Select Dropdown):</label><br>
+              <select id="country" name="user_country" required>
+                <option value="">-- Please choose an option --</option>
+                <optgroup label="South Asia">
+                  <option value="NP" selected>Nepal</option>
+                  <option value="IN">India</option>
+                  <option value="BD">Bangladesh</option>
+                </optgroup>
+                <optgroup label="Other Continents">
+                  <option value="US">United States</option>
+                  <option value="UK">United Kingdom</option>
+                  <option value="AU">Australia</option>
+                </optgroup>
+              </select>
+            </p>
+
+            <!-- Multi-select Menu -->
+            <p>
+              <label for="languages">Operating Systems you use (Hold Ctrl/Cmd to select multiple):</label><br>
+              <select id="languages" name="operating_systems" multiple size="3">
+                <option value="windows">Windows</option>
+                <option value="macos">macOS</option>
+                <option value="linux">Linux</option>
+                <option value="android">Android</option>
+                <option value="ios">iOS</option>
+              </select>
+            </p>
+
+            <!-- Datalist Autocomplete Input -->
+            <p>
+              <label for="browserchoice">Favorite Browser (Datalist auto-complete):</label><br>
+              <input list="browser-list" id="browserchoice" name="favorite_browser" placeholder="Type or select a browser">
+              <datalist id="browser-list">
+                <option value="Google Chrome">
+                <option value="Mozilla Firefox">
+                <option value="Microsoft Edge">
+                <option value="Apple Safari">
+                <option value="Brave">
+                <option value="Opera">
+              </datalist>
+            </p>
+
+            <!-- Multi-line Text Area -->
+            <p>
+              <label for="userbio">Personal Statement or Study Goals (Textarea):</label><br>
+              <textarea id="userbio" name="user_bio" rows="4" cols="50" placeholder="Write your thoughts here..."></textarea>
+            </p>
+
+            <!-- File Upload Input (Single or Multiple) -->
+            <p>
+              <label for="userdocs">Upload Document or Resume (PDF, DOCX, Images):</label><br>
+              <input type="file" id="userdocs" name="user_documents" accept=".pdf,.doc,.docx,image/*" multiple>
+            </p>
+
+            <!-- Hidden Input: sends internal data without showing to the user -->
+            <input type="hidden" name="form_version_id" value="v1.0.4">
+
+            <!-- Search input -->
+            <p>
+              <label for="site-search">Search documentation:</label><br>
+              <input type="search" id="site-search" name="search_query" placeholder="Type keyword...">
+            </p>
+
+            <!-- URL input -->
+            <p>
+              <label for="userwebsite">Personal Website URL:</label><br>
+              <input type="url" id="userwebsite" name="user_website" placeholder="https://example.com">
+            </p>
+
+            <!-- Calculation Output display element -->
+            <p>
+              <label>Calculated Rating (HTML &lt;output&gt; element):</label>
+              <output name="result_score">100% Ready</output>
+            </p>
+          </fieldset>
+
+          <br>
+
+          <!-- Buttons: Submit, Reset, and Generic -->
+          <p>
+            <input type="submit" value="Submit Registration Form">
+            <input type="reset" value="Reset All Fields">
+            <button type="button">Custom &lt;button&gt; Clicker</button>
+          </p>
+
+        </form>
+
+        <p><small><a href="#top">Back to top &#8593;</a></small></p>
+      </section>
+
+      <hr>
+
+      <!-- ================================================================== -->
+      <!-- SECTION 8: SEMANTIC HTML & STRUCTURAL TAGS                         -->
+      <!-- ================================================================== -->
+      <section id="section-semantics">
+        <h2>8. Semantic HTML &amp; Layout Elements</h2>
+        <p>
+          Semantic elements give explicit meaning to browser engines, screen readers, and developers, 
+          rather than using meaningless generic wrappers.
+        </p>
+
+        <!-- Article: Self-contained, syndicatable content -->
+        <article>
+          <header>
+            <h3>Understanding HTML Semantics</h3>
+            <p>
+              Published by <address style="display:inline;"><a href="mailto:author@example.com">HTML Educator</a></address>
+              on <time datetime="2026-11-24">November 24, 2026</time>.
+            </p>
+          </header>
+
+          <p>
+            An <code>&lt;article&gt;</code> represents a complete, self-contained piece of composition in a document, 
+            such as a blog post, news story, or forum reply.
+          </p>
+
+          <!-- Aside: Side content related indirectly to main article -->
+          <aside>
+            <h4>Sidebar Note (&lt;aside&gt;)</h4>
+            <p>
+              <em>Did you know?</em> Before HTML5 was released, developers had to create <code>&lt;div class="header"&gt;</code> 
+              and <code>&lt;div class="footer"&gt;</code>. Modern HTML gives us dedicated structural tags!
+            </p>
+          </aside>
+
+          <!-- Details & Summary: Native Collapsible Accordion without JavaScript -->
+          <h4>Interactive FAQ (&lt;details&gt; and &lt;summary&gt;)</h4>
+          <details open>
+            <summary><strong>Question 1: Does HTML require CSS to function? (Click to toggle)</strong></summary>
+            <p>
+              No! HTML is completely standalone. It defines the structure, data, forms, and semantics of every webpage. 
+              CSS only enhances the visual appearance.
+            </p>
+          </details>
+
+          <details>
+            <summary><strong>Question 2: What is the difference between &lt;b&gt; and &lt;strong&gt;?</strong></summary>
+            <p>
+              Visual browsers display both in bold weight. However, <code>&lt;strong&gt;</code> carries semantic urgency and importance 
+              that screen readers announce with higher emphasis, whereas <code>&lt;b&gt;</code> is purely a typographic style.
+            </p>
+          </details>
+
+          <footer>
+            <p><small>Article Category: Web Foundations &bull; Comments closed</small></p>
+          </footer>
+        </article>
+
+        <p><small><a href="#top">Back to top &#8593;</a></small></p>
+      </section>
+
+      <hr>
+
+      <!-- ================================================================== -->
+      <!-- SECTION 9: CODE, PREFORMATTED, METERS, PROGRESS, DIALOG & MORE     -->
+      <!-- ================================================================== -->
+      <section id="section-other">
+        <h2>9. Code, Preformatted Text &amp; Specialized Elements</h2>
+
+        <!-- Div and Span: Non-semantic generic containers -->
+        <h3>9.1 Generic Containers (&lt;div&gt; and &lt;span&gt;)</h3>
+        <p>
+          <code>&lt;div&gt;</code> is a generic <strong>block-level</strong> container used to group elements together.
+        </p>
+        <div>
+          This sentence is inside an HTML <code>&lt;div&gt;</code> block container.
+          Within it, we can isolate words using a generic <strong>inline</strong> <code>&lt;span&gt;</code> container like 
+          <span>[this highlighted word group]</span>.
+        </div>
+
+        <!-- Quotes: Blockquote and Inline Quote -->
+        <h3>9.2 Quotations (&lt;blockquote&gt; and &lt;q&gt;)</h3>
+        <p>
+          An inline quote uses the <code>&lt;q&gt;</code> tag: 
+          Sir Tim Berners-Lee said, <q cite="https://www.w3.org/">The Web as I envisaged it, we have not seen it yet.</q> 
+          Notice how the browser automatically supplies the quotation marks.
+        </p>
+
+        <p>A long block quotation uses the <code>&lt;blockquote&gt;</code> tag:</p>
+        <blockquote cite="https://en.wikipedia.org/wiki/HTML">
+          Hypertext Markup Language (HTML) is the standard markup language for documents designed to be displayed in a web browser. 
+          It defines the content and structure of web content.
+        </blockquote>
+
+        <!-- Code, Pre, Kbd, Samp, Var -->
+        <h3>9.3 Technical &amp; Computer Code Elements</h3>
+        <p>
+          To display inline code snippets, use the <code>&lt;code&gt;</code> tag, for instance <code>document.getElementById("demo")</code>.
+        </p>
+
+        <p>
+          To display user keyboard shortcuts, use the <code>&lt;kbd&gt;</code> tag: 
+          Press <kbd>Ctrl</kbd> + <kbd>S</kbd> to save your work, or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>I</kbd> to open Developer Tools.
+        </p>
+
+        <p>
+          To display sample computer program output, use the <code>&lt;samp&gt;</code> tag:
+          <samp>Error 404: File Not Found</samp>.
+        </p>
+
+        <p>
+          To display programming variables, use the <code>&lt;var&gt;</code> tag:
+          In the linear equation <var>y</var> = <var>m</var><var>x</var> + <var>b</var>, <var>m</var> represents the slope.
+        </p>
+
+        <p>Preformatted text preserves spaces, tabs, and line breaks exactly as typed inside <code>&lt;pre&gt;</code>:</p>
+<pre>
+*******************************************
+*   ASCII ART / PREFORMATTED CODE BLOCK   *
+*   Spaces and line breaks stay exact!    *
+*   1   2   3   4   5                     *
+*******************************************
+</pre>
+
+        <!-- Progress and Meter Elements -->
+        <h3>9.4 Gauges &amp; Measurements (&lt;progress&gt; and &lt;meter&gt;)</h3>
+
+        <!-- Progress bar: indicates task completion -->
+        <p>
+          <label for="file-progress">File Download Progress (&lt;progress&gt;):</label><br>
+          <progress id="file-progress" value="70" max="100">70%</progress> 70% completed
+        </p>
+
+        <!-- Meter: represents a measurement within a known range (disk space, temperature, scores) -->
+        <p>
+          <label for="disk-meter">Hard Disk Usage Gauge (&lt;meter&gt;):</label><br>
+          <meter id="disk-meter" value="0.8" min="0" max="1.0" low="0.25" high="0.75" optimum="0.15">80%</meter> 80% capacity
+        </p>
+
+        <!-- Data tag: pairs machine-readable data with human-readable text -->
+        <p>
+          Product ID: <data value="PROD-98765">Wireless Mechanical Keyboard</data>
+        </p>
+
+        <!-- Dialog modal tag: Native dialog modal box -->
+        <h3>9.5 Native Modal Dialog (&lt;dialog&gt;)</h3>
+        <p>The <code>&lt;dialog&gt;</code> tag represents a popup dialog box or subwindow:</p>
+        <!-- Adding the open attribute makes it visible by default in pure HTML -->
+        <dialog open>
+          <p><strong>Notice:</strong> This is an HTML5 <code>&lt;dialog&gt;</code> modal box displayed natively!</p>
+          <p>In pure HTML without JavaScript, adding the <code>open</code> attribute renders it on the screen.</p>
+        </dialog>
+
+        <!-- Template tag: Hidden blueprint content intended for later duplication -->
+        <h3>9.6 Inactive Content Template (&lt;template&gt;)</h3>
+        <p>
+          The <code>&lt;template&gt;</code> element holds HTML content that is <strong>not rendered</strong> when the page loads, 
+          serving as a blueprint:
+        </p>
+        <template id="card-template">
+          <div class="card">
+            <h4>Template Title</h4>
+            <p>This content is hidden from view until instantiated.</p>
+          </div>
+        </template>
+        <p><em>(Check the source code: the &lt;template&gt; tag above exists right here, but its contents remain invisible).</em></p>
+
+        <!-- Noscript fallback element -->
+        <h3>9.7 Script Disabled Fallback (&lt;noscript&gt;)</h3>
+        <noscript>
+          <p><strong>Note for user:</strong> JavaScript is currently disabled in your browser. This website is fully accessible via pure HTML!</p>
+        </noscript>
+
+        <p><small><a href="#top">Back to top &#8593;</a></small></p>
+      </section>
+
+      <hr>
+
+      <!-- ================================================================== -->
+      <!-- SECTION 10: HTML ATTRIBUTES DEEP DIVE                              -->
+      <!-- ================================================================== -->
+      <section id="section-attributes">
+        <h2>10. HTML Attributes Deep-Dive</h2>
+        <p>
+          Attributes configure elements and adjust their behavior. Here are live demonstrations of key global attributes:
+        </p>
+
+        <!-- id and class attributes -->
+        <div id="unique-element-identifier" class="important-box tutorial-highlight">
+          <strong>id and class:</strong> 
+          This <code>&lt;div&gt;</code> has an <code>id="unique-element-identifier"</code> (must be unique on the entire page) 
+          and two space-separated classes: <code>class="important-box tutorial-highlight"</code> (classes can be reused on many elements).
+        </div>
+        <br>
+
+        <!-- title attribute: tooltip on hover -->
+        <p title="This popup text appears when you hover your mouse pointer over this sentence!">
+          <strong>title attribute:</strong> Hover your mouse cursor over this sentence to see an HTML browser tooltip!
+        </p>
+
+        <!-- contenteditable attribute: allows user to type directly into any element -->
+        <p>
+          <strong>contenteditable attribute:</strong> 
+          Click on the box below and start typing! The user can edit this text right inside the browser window:
+        </p>
+        <div contenteditable="true" style="border: 2px dashed gray; padding: 10px;">
+          I am an editable HTML box! Click here and edit this sentence with your keyboard.
+        </div>
+        <br>
+
+        <!-- draggable attribute -->
+        <p>
+          <strong>draggable attribute:</strong> 
+          Try clicking and dragging the item below:
+        </p>
+        <div draggable="true" style="border: 1px solid black; padding: 6px; display: inline-block;">
+          &#9776; Drag me around with your mouse!
+        </div>
+        <br><br>
+
+        <!-- tabindex attribute: keyboard focus ordering -->
+        <p>
+          <strong>tabindex attribute:</strong> Press the <kbd>Tab</kbd> key on your keyboard to navigate between these items:
+        </p>
+        <span tabindex="1" style="border: 1px dotted blue; padding: 4px;">Item with tabindex="1"</span>
+        <span tabindex="2" style="border: 1px dotted green; padding: 4px;">Item with tabindex="2"</span>
+        <span tabindex="3" style="border: 1px dotted red; padding: 4px;">Item with tabindex="3"</span>
+        <br><br>
+
+        <!-- custom data-* attributes -->
+        <p>
+          <strong>Custom data-* attributes:</strong> Used to store private, machine-readable data on elements:
+        </p>
+        <button type="button" 
+                data-user-id="98231" 
+                data-role="student" 
+                data-level="advanced">
+          Inspect this button's HTML to see its custom data-* attributes!
+        </button>
+        <br><br>
+
+        <!-- hidden attribute -->
+        <p>
+          <strong>hidden attribute:</strong> The paragraph below contains the boolean <code>hidden</code> attribute, 
+          so the browser does not display it to the user:
+        </p>
+        <p hidden>You cannot see this text on screen because it has the hidden attribute!</p>
+
+        <p><small><a href="#top">Back to top &#8593;</a></small></p>
+      </section>
+
+    </main>
+
+    <hr>
+
+    <!-- ==================================================================== -->
+    <!-- SEMANTIC ELEMENT: <footer> - Page footer and author information      -->
+    <!-- ==================================================================== -->
+    <footer>
+      <address>
+        <strong>Created by:</strong> Your Personal HTML Teacher<br>
+        <strong>Location:</strong> Web Technology Department, College<br>
+        <strong>Contact:</strong> <a href="mailto:htmlteacher@example.com">htmlteacher@example.com</a><br>
+        <strong>Phone:</strong> <a href="tel:+977014444444">+977 (01) 444-4444</a>
+      </address>
+
+      <p>
+        <small>
+          &copy; <time datetime="2026">2026</time> Pure HTML5 Master Project. 
+          All HTML tags and attributes demonstrated in a single valid file.
+        </small>
+      </p>
+
+      <p><a href="#top">Back to the top of this document &#8593;</a></p>
+    </footer>
+
+  </body>
+</html>
